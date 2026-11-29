@@ -7,13 +7,15 @@ Edmonton-based developer. I build websites and chat bots, and I've worked with E
 - JavaScript, HTML, CSS
 - Node.js (discord.js) and Python
 - Telegram and Discord bots, including Bitcoin payments through BTCPay Server
-- Solidity and Ethereum (NFT collections, 2021)
+- Solidity and Ethereum: smart contracts, Hardhat, ethers.js, OpenZeppelin
 - Instagram marketing
 
-## What I'm working on
+## Projects
 
-- A Solidity NFT contract with tests
-- Plain-language write-ups of past smart contract exploits: what broke, why, and how it could have been prevented
+- **[nft-mint-demo](https://github.com/reason-timasina/nft-mint-demo)**: an ERC-721 NFT contract in Solidity (OpenZeppelin) with 11 Hardhat tests, plus a MetaMask wallet-connect mint page
+- **[tx-origin-phishing](https://github.com/reason-timasina/tx-origin-phishing)**: a security write-up showing how `tx.origin` authorization lets an attacker drain a wallet, why a gas limit only hides the bug, and the `msg.sender` fix, with 7 tests
+
+More plain-language write-ups of smart contract vulnerabilities to come.
 
 ## Open to
 
